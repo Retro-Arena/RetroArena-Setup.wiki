@@ -2,6 +2,7 @@
 * [Downloads](http://odroidarena.com/downloads/)
 * [FAQs](http://odroidarena.com/frequently-asked-questions/)
 * [Supported Systems](http://odroidarena.com/supported-systems-and-ports/)
+* [Join our Discord](https://discord.gg/zPy8Psx)
 
 ## Platforms
 * [Atomiswave](https://github.com/Retro-Arena/RetroArena-Setup/wiki/Atomiswave-and-Naomi)
