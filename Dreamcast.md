@@ -6,8 +6,6 @@ Place your BIOS files in:
 * dc_boot.bin
 * dc_flash.bin
 
-[Click here for more information on Dreamcast BIOS and rom setup however remember the username is pigaming for the Odroid and not pi](https://github.com/RetroPie/RetroPie-Setup/wiki/Dreamcast)
-
 | File | Region | md5sum | CRC32 | Comment |
 | :--: | :--: | :--: | :--: | :--: |
 | dc_boot.bin | World | e10c53c2f8b90bab96ead2d368858623 | 89f2b1a1 | |
