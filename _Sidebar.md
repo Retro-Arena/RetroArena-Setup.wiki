@@ -1,6 +1,6 @@
 
-*     Atomiswave
-*     Dreamcast
-*     Naomi
-*     Saturn
-*     Ti-99
+* Atomiswave
+* Dreamcast
+* Naomi
+* Saturn
+* Ti-99
