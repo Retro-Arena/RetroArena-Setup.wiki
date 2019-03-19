@@ -1,4 +1,4 @@
-### BIOS
+## BIOS
 
 Download the Mame BIOS pack. Place the following BIOS files in:
 
