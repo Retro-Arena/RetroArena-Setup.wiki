@@ -1,7 +1,7 @@
 ## Dreamcast BIOS
 Place your BIOS files in:
 
-`/home/pigaming/RetroPie/BIOS/dc`
+`/home/pigaming/RetroArena/BIOS/dc`
 
 * dc_boot.bin
 * dc_flash.bin
@@ -23,6 +23,6 @@ Place your BIOS files in:
 ## Dreamcast Roms
 Place your `.cdi`, `.gdi`, or `.chd` files in:
 
-`/home/pigaming/RetroPie/roms/dreamcast`
+`/home/pigaming/RetroArena/roms/dreamcast`
 
 For .chd files, use the latest chdman.exe from Mame.
