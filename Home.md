@@ -1,1 +1,1 @@
-![](http://theretroarena.com/RA_logo_800x800.png)
+![](http://theretroarena.com/RA_logo_800x800.png =400)
