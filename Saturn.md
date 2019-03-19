@@ -5,8 +5,6 @@ Place your BIOS file in:
 
 `/home/pigaming/RetroArena/BIOS/`
 
-* saturn_bios.bin
-
 | File | Region | md5sum | CRC32 | Comment |
 | :--: | :--: | :--: | :--: | :--: |
 | saturn_bios.bin | Free | bde8d6225194b1be7d7127f9f5a7bb29 | | |
