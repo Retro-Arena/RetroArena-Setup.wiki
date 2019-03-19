@@ -4,7 +4,7 @@
 
 Download the Mame BIOS pack. Place the following BIOS files in:
 
-`/home/pigaming/RetroPie/BIOS/dc`
+`/home/pigaming/RetroArena/BIOS/dc`
 
 * airlbios.zip
 * awbios.zip
@@ -87,11 +87,11 @@ Mame roms (0.198 and above) are now supported after updating the core from binar
 
 Place your `.bin`, `.dat`, or `.zip` files in:
 
-`/home/pigaming/RetroPie/roms/naomi` for Naomi 
+`/home/pigaming/RetroArena/roms/naomi` for Naomi 
 
 And
 
-`/home/pigaming/RetroPie/roms/atomiswave` for Atomiswave
+`/home/pigaming/RetroArena/roms/atomiswave` for Atomiswave
 
 If you prefer not to split your roms between Naomi and Atomiswave, either folder will work and launch the game without issue.
 
