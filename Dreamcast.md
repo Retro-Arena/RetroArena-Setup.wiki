@@ -1,4 +1,4 @@
-## Dreamcast BIOS
+## BIOS
 Place your BIOS files in:
 
 `/home/pigaming/RetroArena/BIOS/dc`
@@ -20,7 +20,7 @@ Place your BIOS files in:
 | dc_flash.bin | Free | 74e3f69c2bb92bc1fc5d9a53dcf6ffe2 | bda0e9aa | atreyu187 Hack |
 
 
-## Dreamcast Roms
+## Roms
 Place your `.cdi`, `.gdi`, or `.chd` files in:
 
 `/home/pigaming/RetroArena/roms/dreamcast`
