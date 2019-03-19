@@ -1,1 +1,1 @@
-<div align="center"><img src="http://theretroarena.com/RA_logo_800x800.png" width="350"></div>
+<div align="center"><img src="http://theretroarena.com/RA_logo_800x800.png" width="400"></div>
