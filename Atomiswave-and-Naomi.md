@@ -1,6 +1,4 @@
-## Atomiswave/Naomi BIOS
-
-### BIOS Instructions
+### BIOS
 
 Download the Mame BIOS pack. Place the following BIOS files in:
 
@@ -79,7 +77,7 @@ If you'd like to skip all of the steps required to make a rom work, then you can
 
 https://github.com/Retro-Arena/RetroArena-Bins/raw/master/odroid-xu4/Reipack.zip
 
-## Atomiswave/Naomi Roms
+## Roms
 
 ### Rom Formats
 
@@ -117,7 +115,7 @@ Display: GAME ASSIGNMENTS ARE INCORRECT. SET CORRECTLY IN SYSTEM ASSIGNMENTS OF 
 
 Resolution: Enter TEST mode. Go to `System Assignments` -> `Monitor Type` -> `Vertical`. This will cause the game to display sideways, set the Screen Orientation to `Vertical` in RetroArch RGUI Options menu.
 
-## Atomiswave/Naomi Compatibility List
+## Compatibility List
 
 The spreadsheet has been updated with BIN and Mame tabs. The BIN tab is outdated. The Mame tab has a list of roms to stay away from as they have issues.
 
