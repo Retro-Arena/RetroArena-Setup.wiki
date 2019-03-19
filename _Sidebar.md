@@ -1,4 +1,4 @@
-## Links
+## Resources
 * [Downloads](http://odroidarena.com/downloads/)
 * [FAQs](http://odroidarena.com/frequently-asked-questions/)
 * [Supported Systems](http://odroidarena.com/supported-systems-and-ports/)
