@@ -6,7 +6,7 @@ This guide assumes you know how to download and burn a copy of the image on your
 
 3. Connect an HDMI 2.0 or newer cable to your display, Ethernet cable (highly recommended for fast transfers) to your router/switch, then the power adapter. If you prefer to use WiFi, we recommend using the official Odroid WiFi Module 5A 802.11a/b/g/n/ac Dual Band.
 
-4. The image has an auto expand script which will initiate a reboot. There is a known issue during reboot where it will hang and not reboot. You must reboot manually via unplug/plug of the power adapter. Wait at least 60 seconds before pulling the plug.
+4. The image has an auto expand script which will initiate a reboot. There is a known issue during reboot where it will hang and not reboot. You must reboot manually via unplug/plug of the power adapter. **Wait at least 60 seconds or when the blue LED light in the device stops blinking before pulling the plug.**
 
 5. The device should now boot with a short video then load EmulationStation.
 
