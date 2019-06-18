@@ -14,6 +14,6 @@ This guide assumes you know how to download and burn a copy of the image on your
 
 7. If you are using the brown brick colored 8Bitdo Wireless Bluetooth USB Adapter or gray brick colored USB Wireless Adapter for PS classic edition, you must follow these steps to get EmulationStation to access your 8Bitdo gamepad:
 
-* Ensure the adapter is using the latest firmware
+* Ensure the adapter is using the latest firmware via [8Bitdo Firmware Updater Tool](http://support.8bitdo.com/firmware-updater.html)
 * Pair your gamepad and adapter normally by pressing the button on the adapter
 * Change the mode of your adapter to D-Input mode. To do this, after pairing the controller the first time, hold the SELECT + RIGHT DPAD for 3 seconds. It will pair once again then let you map in EmulationStation as "Sony Computer Entertainment Wireless Controller"
