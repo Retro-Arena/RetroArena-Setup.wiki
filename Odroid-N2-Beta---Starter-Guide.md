@@ -13,6 +13,7 @@ This guide assumes you know how to download and burn a copy of the image on your
 6. The image is set by default to 720p60hz display resolution for best performance. However, Kodi will not work unless it is set to 1080p60hz. As a workaround, you can go into Settings, launch RetroArena-Setup > Settings > Kodi > select 1080p option then initiate a reboot. You must reboot manually via unplug/plug of the power adapter. You can use the same options to revert back to 720p60hz.
 
 7. If you are using the brown brick colored 8Bitdo Wireless Bluetooth USB Adapter or gray brick colored USB Wireless Adapter for PS classic edition, you must follow these steps to get the image see your 8Bitdo gamepad:
-- Ensure the adapters are using the latest firmware
-- Pair your gamepad and adapter normally
-- Change the mode of your adapter to D-Input mode. To do this, after pairing the controller initially, hold SELECT + the right Dpad for 3 seconds. It will pair once again then let you map in EmulationStation as a Sony Wireless Controller.
+
+* Ensure the adapters are using the latest firmware
+* Pair your gamepad and adapter normally
+* Change the mode of your adapter to D-Input mode. To do this, after pairing the controller initially, hold SELECT + the right Dpad for 3 seconds. It will pair once again then let you map in EmulationStation as a Sony Wireless Controller.
