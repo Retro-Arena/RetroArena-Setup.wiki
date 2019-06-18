@@ -2,7 +2,7 @@ This guide assumes you know how to download and burn a copy of the image on your
 
 1. Once you have burned the image on the card, insert it into the device.
 
-2. Ensure the white Boot Select Switch in front of the device is set to the **right**. It's either left or right. Ensure it is on the **right **side.
+2. Ensure the white Boot Select Switch in front of the device is set to the **right**. It's either left or right. Ensure it is on the **right** side.
 
 3. Connect an HDMI 2.0 or newer cable to your display, Ethernet cable (highly recommended for fast transfers) to your router/switch, then the power adapter. If you prefer to use WiFi, we recommend using the official Odroid WiFi Module 5A 802.11a/b/g/n/ac Dual Band.
 
