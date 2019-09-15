@@ -11,74 +11,13 @@ Download the Mame BIOS pack. Place the following BIOS files in:
 * hod2bios.zip
 * naomi.zip
 
-### BIOS Selector
-The emulator allows you to select the appropriate BIOS via RetroArch RGUI `Options` -> `Region`. The default region is `USA`. You can also select `Japan` and `Europe` which is actually the Export BIOS.
-
-RetroArch allows you to save per ROM setting by selecting the name of the ROM in `Options` menu (hint: it's the top first option).
-
-The following Mame ROMS must use `Japan` as the Region in Options menu.
-* ausfache
-* azumanga
-* bdrdown
-* chocomk
-* cvsgd
-* derbyoc
-* derbyoc2
-* dybb99
-* dybbnao
-* ggram2
-* ggxxac
-* ggxxrl
-* ggxxrlo
-* ggxxsla
-* ikaruga
-* inunoos
-* jingystm
-* kurucham
-* lupinsho
-* luptype
-* mamonoro
-* marstv
-* mbaa
-* mbaao
-* meltyb
-* meltybld
-* meltyblo
-* meltybo
-* moeru
-* psyvar2
-* qmegamis
-* quizqgd
-* radirgy
-* radirgyn
-* radirgyo
-* rhytngk
-* senko
-* senkoo
-* shangril
-* shikgam2
-* sl2007
-* ss2005
-* ss2005o
-* starseek
-* suchie3
-* takoron
-* tduno
-* tetkiwam
-* trgheart
-* trghearto
-* trizeal
-* undefeat
-* usagiym
-* zunou
-
 ## Roms
 
 ### Rom Formats
 
 Mame roms (0.198 and above) are now supported after updating the core from binary or source. Direct loading of BIN/DAT files are supported and use the same BIOS selection as described above.
 
-Place your `.bin`, `.dat`, or `.zip` files in:
+Place your `.zip` files in:
 
 `/home/pigaming/RetroArena/roms/naomi` for Naomi 
 
