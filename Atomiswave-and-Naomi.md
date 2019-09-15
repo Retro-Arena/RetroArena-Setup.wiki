@@ -15,7 +15,7 @@ Download the Mame BIOS pack. Place the following BIOS files in:
 
 ### Rom Formats
 
-Mame roms (0.198 and above) are now supported after updating the core from binary or source. Direct loading of BIN/DAT files are supported and use the same BIOS selection as described above.
+Mame roms (0.198 and above) are now supported. Bin/dat rom files are now deprecated.
 
 Place your `.zip` files in:
 
