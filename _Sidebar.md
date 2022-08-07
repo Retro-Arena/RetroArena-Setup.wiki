@@ -1,7 +1,7 @@
 ## Resources
-* [Downloads](http://odroidarena.com/downloads/)
-* [FAQs](http://odroidarena.com/frequently-asked-questions/)
-* [Supported Systems](http://odroidarena.com/supported-systems-and-ports/)
+* [Downloads](https://techtoytinker.com/)
+* [FAQs](https://techtoytinker.com/tech-toy-tutorials)
+* [Supported Systems](https://techtoytinker.com/systems-supported)
 * [Join our Discord](https://discord.gg/zPy8Psx)
 
 ## Platforms
